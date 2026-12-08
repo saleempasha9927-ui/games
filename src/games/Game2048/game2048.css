@@ -1,0 +1,2 @@
+.g2048-board { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:12px; width:min(92vw,380px); aspect-ratio:1; border-radius:1rem; background:rgba(0,0,0,.4); border:2px solid var(--purple); touch-action:none; }
+.g2048-tile { display:grid; place-items:center; border-radius:.7rem; font-weight:900; font-size:clamp(1.2rem,6vw,2rem); background:rgba(255,255,255,.07); transition:background .15s; }

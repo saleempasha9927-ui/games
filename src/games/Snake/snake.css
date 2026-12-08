@@ -1,0 +1,3 @@
+.snake-canvas { border-radius:.75rem; border:2px solid var(--purple); box-shadow:0 0 25px var(--purple); max-width:100%; background:#050816; touch-action:none; }
+.snake-pad { display:grid; grid-template-columns:repeat(3,56px); gap:6px; justify-content:center; margin-top:1rem; }
+@media (min-width:768px){ .snake-pad{display:none;} }

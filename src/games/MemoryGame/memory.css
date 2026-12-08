@@ -1,0 +1,4 @@
+.mem-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; width:min(92vw,400px); }
+.mem-card { aspect-ratio:1; border-radius:.8rem; font-size:2.2rem; display:grid; place-items:center; cursor:pointer; border:1px solid var(--border); background:linear-gradient(135deg,var(--purple),var(--blue)); color:transparent; transition:transform .3s; }
+.mem-card.show { background:rgba(255,255,255,.1); color:inherit; transform:rotateY(180deg) scaleX(-1); }
+.mem-card.matched { box-shadow:0 0 16px var(--blue); opacity:.7; }

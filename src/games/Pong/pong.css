@@ -1,0 +1,1 @@
+.pong-canvas { width:min(92vw,600px); aspect-ratio:3/2; border-radius:.75rem; border:2px solid var(--blue); box-shadow:0 0 25px var(--blue); background:#050816; touch-action:none; }

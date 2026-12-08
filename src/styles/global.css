@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { margin:0; color:var(--text); background:radial-gradient(circle at 20% 0%, var(--bg2), var(--bg) 60%); min-height:100vh; font-family:'Segoe UI',system-ui,sans-serif; }
+.glass { background:var(--card); backdrop-filter:blur(14px); border:1px solid var(--border); border-radius:1.25rem; box-shadow:0 0 24px rgba(168,85,247,.2); }
+.neon-text { background:linear-gradient(90deg,var(--blue),var(--purple),var(--orange)); -webkit-background-clip:text; color:transparent; }
+.btn { padding:.65rem 1.4rem; border-radius:.9rem; font-weight:700; transition:.2s; cursor:pointer; border:1px solid var(--border); color:var(--text); background:var(--card); }
+.btn:hover { transform:translateY(-2px); box-shadow:0 0 18px var(--purple); }
+.btn-primary { background:linear-gradient(90deg,var(--purple),var(--blue)); color:#fff; border:none; }
+.muted { color:var(--muted); }
+.scroll-x { display:flex; gap:1rem; overflow-x:auto; padding-bottom:1rem; scroll-snap-type:x mandatory; }
+.scroll-x > * { flex:0 0 260px; scroll-snap-align:start; }
